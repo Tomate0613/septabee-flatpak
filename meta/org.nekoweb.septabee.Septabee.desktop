@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Septabee
+Comment=funny daw
+Exec=launch-app
+Terminal=false
+Categories=Audio;
+Icon=org.nekoweb.septabee.Septabee

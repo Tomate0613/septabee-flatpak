@@ -1,0 +1,41 @@
+app-id: org.nekoweb.septabee.Septabee
+runtime: org.freedesktop.Platform
+runtime-version: 26.08
+sdk: org.freedesktop.Sdk
+command: launch-app
+
+finish-args:
+  - --socket=x11
+  - --socket=wayland
+  - --device=dri
+  - --share=ipc
+  - --share=network # septabee needs network access to download its llvm jit stuff, you can probably revoke this after
+  - --socket=fallback-x11
+  - --filesystem=xdg-run/pipewire-0
+  - --filesystem=xdg-documents
+
+modules:
+  - name: install
+    buildsystem: simple
+    build-commands:
+      - 'mkdir -p /app/bin /app/libexec'
+      - 'cp -r * /app/libexec'
+      - 'ln -s /app/libexec/septabee /app/bin/launch-app'
+    # DOESN'T FUCKING WOOOORKKKKKK
+    # :waaaa:
+    # post-install:
+    #   - setcap cap_sys_nice=ep /app/libexec/septabee cap_sys_nice=ep /app/libexec/septabee-sounds
+    sources:
+      - type: archive
+        url: https://septabee.nekoweb.org/important_stuff/SEPTABEE_DOWNLOADS/version_B/septabee_linux_B_T3.7z
+        sha256: bdd5c9e10bacbe2fde873b66a768a26e21592c9bdb53bfa646747b2929b1ac50
+  - name: meta
+    buildsystem: simple
+    build-commands:
+      - install -Dm644 org.nekoweb.septabee.Septabee.metainfo.xml /app/share/metainfo/org.nekoweb.septabee.Septabee.metainfo.xml
+      - install -Dm644 org.nekoweb.septabee.Septabee.desktop /app/share/applications/org.nekoweb.septabee.Septabee.desktop
+      - install -Dm644 org.nekoweb.septabee.Septabee.png /app/share/icons/hicolor/512x512/apps/org.nekoweb.septabee.Septabee.png
+    sources:
+      - type: dir
+        path: ./meta
+

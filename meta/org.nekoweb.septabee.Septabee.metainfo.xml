@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.nekoweb.septabee.Septabee</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>Septabee</name>
+  <summary>Funny DAW</summary>
+  
+  <description>
+    <p>A funny DAW</p>
+  </description>
+  
+  <url type="homepage">https://septabee.nekoweb.org</url>
+
+  <launchable type="desktop-id">org.nekoweb.septabee.Septabee.desktop</launchable>
+  <releases>
+    <release version="0.0.3" date="2026-09-05">
+    </release>
+  </releases>
+</component>
