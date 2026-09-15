@@ -9,10 +9,9 @@ finish-args:
   - --socket=wayland
   - --device=dri
   - --share=ipc
-  - --share=network # septabee needs network access to download its llvm jit stuff, you can probably revoke this after
   - --socket=fallback-x11
   - --filesystem=xdg-run/pipewire-0
-  - --filesystem=xdg-documents
+  - --filesystem=xdg-documents/Septabee
 
 modules:
   - name: install
@@ -27,8 +26,8 @@ modules:
     #   - setcap cap_sys_nice=ep /app/libexec/septabee cap_sys_nice=ep /app/libexec/septabee-sounds
     sources:
       - type: archive
-        url: https://septabee.nekoweb.org/important_stuff/SEPTABEE_DOWNLOADS/version_B/septabee_linux_B_T4.7z
-        sha256: 52ebb7835d5309ccce483c75e40a84253a2c3e43e304d6968c100f15ff2e370f
+        url: https://septabee.nekoweb.org/important_stuff/SEPTABEE_DOWNLOADS/version_B/septabee_linux_B_T11_offline.7z
+        sha256: 3586c7b7b2a38176a8b15d422ddd6723bea06295934c4d0d636b2d08e4cb1dd3
   - name: meta
     buildsystem: simple
     build-commands:
