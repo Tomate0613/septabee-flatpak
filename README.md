@@ -1,3 +1,7 @@
+# NOT MAINTAINED
+I no longer maintain this
+
+
 Flatpak manifest for Lost Robots' Septabee DAW.
 
 Icon by @reimelselden in the Septabee Discord server.
