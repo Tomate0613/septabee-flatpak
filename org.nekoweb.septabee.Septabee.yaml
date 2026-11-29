@@ -26,8 +26,8 @@ modules:
     #   - setcap cap_sys_nice=ep /app/libexec/septabee cap_sys_nice=ep /app/libexec/septabee-sounds
     sources:
       - type: archive
-        url: https://downloads.septabee.com/SEPTABEE_DOWNLOADS/septabee_linux_B_T25_offline.7z
-        sha256: e41a743fe4abd522ab6e389ab5bba0680292a0818e1d576ace7399c65dbf01a3
+        url: https://downloads.septabee.com/SEPTABEE_DOWNLOADS/septabee_linux_B_T33_offline.7z
+        sha256: ecc13c014112776891b61825cdaf80aa0a66f18593f1817b7e70f2a4294c6528
   - name: meta
     buildsystem: simple
     build-commands:
